@@ -3,4 +3,4 @@ python-dotenv
 qdrant_client
 streamlit
 streamlit-audiorecorder==0.0.6
-pydup
+pydub
